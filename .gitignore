@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+.env.*
+.Python
+pyvenv.cfg
+
+# Vercel
+.vercel/
+*.log
+
+# IDE
+.vscode/
+.idea/
